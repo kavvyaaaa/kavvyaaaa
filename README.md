@@ -1,46 +1,17 @@
-<!-- 
-
-<div align="center">
-  
-  # Hi 👋, I'm Kavya 
-  
-</div>
-
-<div align="center">
-  
-A Computer Science student with interest in Artificial Intelligence, Machine Learning, Data Science and Web Development.
-
-Interested in AI, real-world applications, and tech innovation
-
-</div>
-
-
-# 🎓 Education
-### B.Tech in Computer Science and Engineering
-*Symbiosis Institute of Technology, Pune*
-
-
-## Holopins
-[![An image of @kavvyaaaa's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/kavvyaaaa)](https://holopin.io/@kavvyaaaa)
-
-
-
-![Profile Views](https://komarev.com/ghpvc/?username=kavvyaaaa&color=blue) -->
-
-
-
- 
 <div align="center">
 
 # Kavya Raj
 
 ### Computer Science Student | Software Developer | AI/ML Enthusiast
 
+[![Profile Views](https://komarev.com/ghpvc/?username=kavvyaaaa&label=Profile%20Views&color=7B68EE&style=flat)](https://github.com/kavvyaaaa)
+[![GitHub followers](https://img.shields.io/github/followers/kavvyaaaa?label=Followers&style=flat&color=7B68EE)](https://github.com/kavvyaaaa?tab=followers)
+
 B.Tech Computer Science @ Symbiosis Institute of Technology, Pune
 
 I enjoy building software, exploring machine learning, and understanding the systems behind the technology we use.
 
-[Portfolio](https://kavvyaaaa.vercel.app/) · [GitHub](https://github.com/kavvyaaaa) · [LinkedIn](https://linkedin.com/in/kavvyaaaa) · [Email](mailto:kavyaraj26oct@gmail.com)
+[Portfolio](https://kavvyaaaa.vercel.app/) · [LinkedIn](https://linkedin.com/in/kavvyaaaa) · [GitHub](https://github.com/kavvyaaaa) · [Email](mailto:kavyaraj26oct@gmail.com)
 
 </div>
 
@@ -48,17 +19,15 @@ I enjoy building software, exploring machine learning, and understanding the sys
 
 ## About Me
 
-I'm a Computer Science undergraduate at Symbiosis Institute of Technology, Pune, with an interest in software development, artificial intelligence, and cybersecurity.
+I'm a Computer Science undergraduate at Symbiosis Institute of Technology, Pune, interested in software development, artificial intelligence, and cybersecurity.
 
-I enjoy working on projects that allow me to explore different areas of computer science, whether that's developing a machine learning model, building a backend system, or understanding how network security works.
+I enjoy working across different areas of computer science, from developing machine learning models and building backend systems to exploring networking and security.
 
 Most of my learning comes from experimenting, working on projects, and getting hands-on experience with technologies beyond the classroom.
 
-Currently, I'm working on strengthening my foundations in machine learning and data science while continuing to explore software engineering and system design.
+Currently, I'm focusing on strengthening my foundations in machine learning and data science while continuing to explore software engineering and system design.
 
-## Projects
-
-A selection of projects I've worked on across machine learning, cybersecurity, and software development.
+## Selected Projects
 
 ### Zero-Trust Cybersecurity Grid Monitoring System
 
@@ -82,17 +51,6 @@ A network intrusion detection system combining supervised and unsupervised machi
 - Performed feature engineering, class balancing, and comparative model evaluation.
 - Achieved 97% accuracy and 98% precision in reported experiments.
 
-### AI-Powered Code Quality Analyzer
-
-`Python` `Scikit-learn` `GitPython` `XGBoost`
-
-A software analytics tool that uses machine learning to predict defect-prone modules based on software engineering metrics.
-
-- Extracts metrics such as cyclomatic complexity, coupling, maintainability, and code churn.
-- Works with five PROMISE benchmark datasets containing over 3,500 source files.
-- Compares Logistic Regression, Random Forest, and XGBoost.
-- Provides feature-importance-based explanations for model predictions.
-
 ### Multithreaded HTTP Web Server
 
 `C++` `POSIX Sockets` `Multithreading` `Linux`
@@ -104,21 +62,33 @@ A multithreaded HTTP server built from scratch to explore networking and concurr
 - Includes caching, rate limiting, and structured logging.
 - Focuses on concurrency, server performance, and efficient resource utilization.
 
-More projects and experiments can be found in my [repositories](https://github.com/kavvyaaaa?tab=repositories).
+More projects and experiments are available in my [GitHub repositories](https://github.com/kavvyaaaa?tab=repositories).
 
 ---
 
 ## Technical Skills
 
-| Category | Technologies |
+<div align="center">
+
+**Languages**
+
+[![Languages](https://skillicons.dev/icons?i=python,cpp,c,java,js)](https://skillicons.dev)
+
+**Web Development & Databases**
+
+[![Web Development](https://skillicons.dev/icons?i=react,nodejs,express,flask,postgres,mongodb)](https://skillicons.dev)
+
+**Tools & Platforms**
+
+[![Tools](https://skillicons.dev/icons?i=git,github,linux,vscode)](https://skillicons.dev)
+
+</div>
+
+| Category | Technologies & Concepts |
 |:--|:--|
-| Programming Languages | Python, C, C++, Java, JavaScript |
-| AI & Machine Learning | Scikit-learn, XGBoost, Supervised Learning, Unsupervised Learning, Classification, Regression, Clustering |
+| AI & Machine Learning | Scikit-learn, XGBoost, Supervised & Unsupervised Learning, Classification, Regression, Clustering |
 | Data Science | Pandas, NumPy, Matplotlib, Seaborn, Data Preprocessing, EDA |
-| Web Development | React, Node.js, Express.js, Flask |
-| Databases | PostgreSQL, MongoDB, SQL |
-| Core Computer Science | DSA, OOP, DBMS, Operating Systems, Computer Networks, System Design |
-| Tools | Git, GitHub, Linux, Jupyter Notebook, VS Code |
+| Core CS | DSA, OOP, DBMS, Operating Systems, Computer Networks, System Design |
 
 ## Experience
 
@@ -126,21 +96,16 @@ More projects and experiments can be found in my [repositories](https://github.c
 
 *July 2026 – Present*
 
-Selected for the SCAAI Research Internship 2026, working under guidance on an AI research project.
+Selected for the SCAAI Research Internship 2026, working under faculty guidance on an AI research project.
 
-## Achievements & Activities
+## Achievements
 
 - Published a patent with the Indian Patent Office.
 - Completed Hacktoberfest 2025 with 13 merged pull requests.
-- Selected for GirlScript Summer of Code and contributed to open-source projects.
+- Selected for GirlScript Summer of Code as an open-source contributor.
 - Secured 35th rank in the CTF competition organized by CTF7.
-- Participated in the Google GenAI Exchange Hackathon.
-- Member of Codex Club, SIT Pune.
-- Contributed to documentation and design activities at the Cybersecurity and Blockchain Club, SIT Pune.
 
 ## Currently Learning
-
-I'm working on developing a deeper understanding of:
 
 - Machine learning algorithms and model evaluation.
 - Data preprocessing, exploratory data analysis, and data visualization.
@@ -148,12 +113,36 @@ I'm working on developing a deeper understanding of:
 - Agentic AI and practical applications of intelligent systems.
 - System design and scalable software development.
 
-## Connect
+---
 
-I'm always interested in connecting with people working on interesting technical projects, learning about new technologies, and collaborating on ideas.
+## GitHub Activity
 
-**Feel free to reach out.**
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=kavvyaaaa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavvyaaaa&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=kavvyaaaa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+## Holopin Badges
+
+<div align="center">
+
+[![Holopin badges](https://holopin.me/kavvyaaaa)](https://holopin.io/@kavvyaaaa)
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's connect.
 
 [Portfolio](https://kavvyaaaa.vercel.app/) · [LinkedIn](https://linkedin.com/in/kavvyaaaa) · [GitHub](https://github.com/kavvyaaaa) · [Email](mailto:kavyaraj26oct@gmail.com)
 
+*Always learning, building, and figuring things out.*
 
+</div>
