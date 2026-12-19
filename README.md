@@ -11,8 +11,6 @@ B.Tech Computer Science @ Symbiosis Institute of Technology, Pune
 
 I enjoy building software, exploring machine learning, and understanding the systems behind the technology we use.
 
-[Portfolio](https://kavvyaaaa.vercel.app/) · [LinkedIn](https://linkedin.com/in/kavvyaaaa) · [GitHub](https://github.com/kavvyaaaa) · [Email](mailto:kavyaraj26oct@gmail.com)
-
 </div>
 
 ---
@@ -123,7 +121,7 @@ Selected for the SCAAI Research Internship 2026, working under faculty guidance 
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavvyaaaa&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=kavvyaaaa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=kavvyaaaa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
