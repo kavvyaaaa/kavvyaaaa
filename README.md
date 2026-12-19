@@ -121,7 +121,7 @@ Selected for the SCAAI Research Internship 2026, working under faculty guidance 
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavvyaaaa&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=kavvyaaaa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="40%" src="https://github-readme-streak-stats.herokuapp.com/?user=kavvyaaaa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
