@@ -126,7 +126,7 @@ More projects and experiments can be found in my [repositories](https://github.c
 
 *July 2026 – Present*
 
-Selected for the SCAAI Research Internship 2026, working under the guidance of a faculty mentor on an AI research project.
+Selected for the SCAAI Research Internship 2026, working under guidance on an AI research project.
 
 ## Achievements & Activities
 
