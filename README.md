@@ -65,7 +65,7 @@ More projects and experiments are available in my [GitHub repositories](https://
 ---
 
 ## Technical Skills
-
+<!-- 
 <div align="center">
 
 **Languages**
@@ -80,7 +80,7 @@ More projects and experiments are available in my [GitHub repositories](https://
 
 [![Tools](https://skillicons.dev/icons?i=git,github,linux,vscode)](https://skillicons.dev)
 
-</div>
+</div> -->
 
 | Category | Technologies & Concepts |
 |:--|:--|
